@@ -24,6 +24,10 @@ Never mix data-stage and control-stage logic:
 - **Event registration:** Never mutate `script.on_event` registrations conditionally based on mutable `storage` inside `on_load` without keeping behavior identical across save/load (prevent multiplayer desyncs).
 - **Locale files:** Place all user-facing strings in `locale/en/<mod>.cfg` using standard `[item-name]`, `[recipe-name]`, `[entity-name]`, `[technology-name]`, and `[mod-setting-name]` sections. Avoid hardcoded English strings in prototypes or runtime `player.print` calls.
 - **Prototypes:** Reuse existing base/Space Age asset paths when prototyping before creating custom graphics; keep `icon_size` and mipmap counts accurate.
+- **Factorio 2.1 recipe schema:**
+  - Use `independent_probability` (or `shared_probability = { min = ..., max = ... }`) instead of legacy `probability` on recipe `results`.
+  - `angelbob-spaceage-rebalance` enforces strict 2.1 schema validation in `data-final-fixes.lua` (`scripts/final/factorio-21-prep.lua`) and expects crafting machines to handle `quality` in `allowed_effects` (otherwise it auto-repairs them).
+  - When verifying external prototype names, inspect the installed mod zips in `~/.factorio/mods/` (symlinked at `../mods`) — especially `migrations/*_2.0.0.json` — using Python `zipfile` rather than guessing from 1.1 memory.
 
 ## 5. Performance Guidelines
 - Avoid heavy `surface.find_entities_filtered` scans inside `on_tick`.

@@ -50,7 +50,7 @@ data:extend(
   {
     type = "item",
     name = "food-soylent-green",
-    icon = "__fconsumer__/icons/algae-patty.png",
+    icon = "__fconsumer__/icons/food-soylent-green.png",
     icon_size = 32,
     subgroup = "fconsumer-food",
     order = "a[food-soylent-green]",
@@ -91,7 +91,7 @@ data:extend(
   {
     type = "item",
     name = "food-burrito",
-    icon = "__fconsumer__/icons/algae-patty.png",
+    icon = "__fconsumer__/icons/food-burrito.png",
     icon_size = 32,
     subgroup = "fconsumer-food",
     order = "a",
@@ -117,8 +117,18 @@ data:extend(
     type = "recipe",
     name = "cook-burrito-food",
     subgroup = "fconsumer-food",
-    icon = "__fconsumer__/icons/food.png",
-    icon_size = 32,
+    icons = {
+      {
+        icon = "__fconsumer__/icons/food.png",
+        icon_size = 32,
+      },
+      {
+        icon = "__fconsumer__/icons/food-burrito.png",
+        icon_size = 32,
+        scale = 0.55,
+        shift = {8, 8},
+      },
+    },
     enabled = true,
     main_product = "", -- force use of recipe name.
     ingredients =
@@ -136,7 +146,7 @@ data:extend(
   {
     type = "item",
     name = "food-salad",
-    icon = "__fconsumer__/icons/algae-patty.png",
+    icon = "__fconsumer__/icons/food-salad.png",
     icon_size = 32,
     subgroup = "fconsumer-food",
     order = "a",
@@ -161,8 +171,18 @@ data:extend(
     type = "recipe",
     name = "cook-salad-food",
     subgroup = "fconsumer-food",
-    icon = "__fconsumer__/icons/food.png",
-    icon_size = 32,
+    icons = {
+      {
+        icon = "__fconsumer__/icons/food.png",
+        icon_size = 32,
+      },
+      {
+        icon = "__fconsumer__/icons/food-salad.png",
+        icon_size = 32,
+        scale = 0.55,
+        shift = {8, 8},
+      },
+    },
     enabled = true,
     main_product = "", -- force use of recipe name.
     ingredients =
@@ -179,7 +199,7 @@ data:extend(
   {
     type = "item",
     name = "food-cereal",
-    icon = "__fconsumer__/icons/algae-patty.png",
+    icon = "__fconsumer__/icons/food-cereal.png",
     icon_size = 32,
     subgroup = "fconsumer-food",
     order = "a",
@@ -204,8 +224,18 @@ data:extend(
     type = "recipe",
     name = "cook-cereal-food",
     subgroup = "fconsumer-food",
-    icon = "__fconsumer__/icons/food.png",
-    icon_size = 32,
+    icons = {
+      {
+        icon = "__fconsumer__/icons/food.png",
+        icon_size = 32,
+      },
+      {
+        icon = "__fconsumer__/icons/food-cereal.png",
+        icon_size = 32,
+        scale = 0.55,
+        shift = {8, 8},
+      },
+    },
     enabled = true,
     main_product = "", -- force use of recipe name.
     ingredients =
@@ -222,7 +252,7 @@ data:extend(
   {
     type = "item",
     name = "food-stir-fry",
-    icon = "__fconsumer__/icons/algae-patty.png",
+    icon = "__fconsumer__/icons/food-stir-fry.png",
     icon_size = 32,
     subgroup = "fconsumer-food",
     order = "a",
@@ -251,8 +281,18 @@ data:extend(
     name = "cook-stir-fry-food",
     category = "crafting-with-fluid",
     subgroup = "fconsumer-food",
-    icon = "__fconsumer__/icons/food.png",
-    icon_size = 32,
+    icons = {
+      {
+        icon = "__fconsumer__/icons/food.png",
+        icon_size = 32,
+      },
+      {
+        icon = "__fconsumer__/icons/food-stir-fry.png",
+        icon_size = 32,
+        scale = 0.55,
+        shift = {8, 8},
+      },
+    },
     enabled = true,
     main_product = "", -- force use of recipe name.
     ingredients =
@@ -271,7 +311,7 @@ data:extend(
   {
     type = "item",
     name = "food-fried-fish",
-    icon = "__fconsumer__/icons/algae-patty.png",
+    icon = "__fconsumer__/icons/food-fried-fish.png",
     icon_size = 32,
     subgroup = "fconsumer-food",
     order = "a",
@@ -282,7 +322,7 @@ data:extend(
     name = "cook-fried-fish",
     category = "crafting-with-fluid",
     subgroup = "fconsumer-specific-food",
-    icon = "__fconsumer__/icons/algae-patty.png",
+    icon = "__fconsumer__/icons/food-fried-fish.png",
     icon_size = 32,
     enabled = true,
     main_product = "", -- force use of recipe name.
@@ -301,8 +341,13 @@ data:extend(
     name = "cook-fried-levac",
     category = "crafting-with-fluid",
     subgroup = "fconsumer-specific-food",
-    icon = "__fconsumer__/icons/algae-patty.png",
-    icon_size = 32,
+    icons = {
+      {
+        icon = "__fconsumer__/icons/food-fried-fish.png",
+        icon_size = 32,
+        tint = {r = 0.75, g = 1.0, b = 0.8},
+      },
+    },
     enabled = true,
     main_product = "", -- force use of recipe name.
     ingredients =
@@ -320,8 +365,18 @@ data:extend(
     name = "cook-fried-fish-food",
     category = "crafting-with-fluid",
     subgroup = "fconsumer-food",
-    icon = "__fconsumer__/icons/food.png",
-    icon_size = 32,
+    icons = {
+      {
+        icon = "__fconsumer__/icons/food.png",
+        icon_size = 32,
+      },
+      {
+        icon = "__fconsumer__/icons/food-fried-fish.png",
+        icon_size = 32,
+        scale = 0.55,
+        shift = {8, 8},
+      },
+    },
     enabled = true,
     main_product = "", -- force use of recipe name.
     ingredients =
@@ -339,8 +394,19 @@ data:extend(
     name = "cook-fried-levac-food",
     category = "crafting-with-fluid",
     subgroup = "fconsumer-food",
-    icon = "__fconsumer__/icons/food.png",
-    icon_size = 32,
+    icons = {
+      {
+        icon = "__fconsumer__/icons/food.png",
+        icon_size = 32,
+      },
+      {
+        icon = "__fconsumer__/icons/food-fried-fish.png",
+        icon_size = 32,
+        scale = 0.55,
+        shift = {8, 8},
+        tint = {r = 0.75, g = 1.0, b = 0.8},
+      },
+    },
     enabled = true,
     main_product = "", -- force use of recipe name.
     ingredients =
@@ -358,7 +424,7 @@ data:extend(
   {
     type = "item",
     name = "food-all",
-    icon = "__fconsumer__/icons/food.png",
+    icon = "__fconsumer__/icons/food-all.png",
     icon_size = 32,
     subgroup = "fconsumer-food",
     order = "b",

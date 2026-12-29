@@ -151,8 +151,18 @@ data:extend(
     name = "ent-biters-small",
     category = "stadium-show",
     subgroup = "fconsumer-entertainment",
-    icon = "__fconsumer__/icons/stadium.png",
-    icon_size = 32,
+    icons = {
+      {
+        icon = "__fconsumer__/icons/stadium.png",
+        icon_size = 32,
+      },
+      {
+        icon = "__angelsbioprocessinggraphics__/graphics/icons/biter-small.png",
+        icon_size = 32,
+        scale = 0.6,
+        shift = {8, 8},
+      },
+    },
     enabled = true,
     ingredients =
     {
@@ -170,8 +180,18 @@ data:extend(
     name = "ent-biters-medium",
     category = "stadium-show",
     subgroup = "fconsumer-entertainment",
-    icon = "__fconsumer__/icons/stadium.png",
-    icon_size = 32,
+    icons = {
+      {
+        icon = "__fconsumer__/icons/stadium.png",
+        icon_size = 32,
+      },
+      {
+        icon = "__angelsbioprocessinggraphics__/graphics/icons/biter-medium.png",
+        icon_size = 32,
+        scale = 0.6,
+        shift = {8, 8},
+      },
+    },
     enabled = true,
     ingredients =
     {
@@ -189,8 +209,18 @@ data:extend(
     name = "ent-biters-big",
     category = "stadium-show",
     subgroup = "fconsumer-entertainment",
-    icon = "__fconsumer__/icons/stadium.png",
-    icon_size = 32,
+    icons = {
+      {
+        icon = "__fconsumer__/icons/stadium.png",
+        icon_size = 32,
+      },
+      {
+        icon = "__angelsbioprocessinggraphics__/graphics/icons/biter-big.png",
+        icon_size = 32,
+        scale = 0.6,
+        shift = {8, 8},
+      },
+    },
     enabled = true,
     ingredients =
     {
@@ -208,8 +238,18 @@ data:extend(
     name = "ent-stadium-show",
     category = "stadium-show",
     subgroup = "fconsumer-entertainment",
-    icon = "__fconsumer__/icons/stadium.png",
-    icon_size = 32,
+    icons = {
+      {
+        icon = "__fconsumer__/icons/stadium.png",
+        icon_size = 32,
+      },
+      {
+        icon = "__fconsumer__/icons/cp-ent-show.png",
+        icon_size = 32,
+        scale = 0.6,
+        shift = {8, 8},
+      },
+    },
     enabled = true,
     ingredients =
     {

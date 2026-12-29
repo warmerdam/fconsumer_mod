@@ -138,7 +138,7 @@ data:extend(
     enabled = true,
     ingredients =
     {
-      {type = "item", name = "lead-plate", amount = 1},
+      {type = "item", name = "bob-lead-plate", amount = 1},
     },
     energy_required = 3, -- crafting time
     results = 
@@ -219,7 +219,7 @@ data:extend(
       -- (blue) Electronic Circuit Board
       {type = "item", name = "processing-unit", amount = 1},
       -- CPU
-      {type = "item", name = "processing-electronics", amount = 1},
+      {type = "item", name = "bob-processing-electronics", amount = 1},
     },
     energy_required = 5, -- crafting time
     results = 
@@ -296,7 +296,7 @@ data:extend(
     ingredients =
     {
       {type = "item", name = "angels-plate-glass", amount = 1},
-      {type = "item", name = "solid-rubber", amount = 1},
+      {type = "item", name = "angels-solid-rubber", amount = 1},
       {type = "item", name = "steel-plate", amount = 1},
       {type = "item", name = "engine-unit", amount = 1},
     },
@@ -337,7 +337,7 @@ data:extend(
     ingredients =
     {
       {type = "item", name = "iron-plate", amount = 1},
-      {type = "item", name = "angels-wire-copper", amount = 1},
+      {type = "item", name = "copper-cable", amount = 1},
       {type = "item", name = "electronic-circuit", amount = 1},
     },
     energy_required = 5, -- crafting time

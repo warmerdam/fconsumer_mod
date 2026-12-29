@@ -139,7 +139,7 @@ data:extend(
     ingredients =
     {
       {type = "item", name = "angels-plate-gold", amount = 1},
-      {type = "item", name = "crystal-full-harmonic", amount = 1},
+      {type = "item", name = "angels-crystal-full-harmonic", amount = 1},
     },
     energy_required = 10, -- crafting time
     results = 
@@ -178,7 +178,7 @@ data:extend(
     ingredients =
     {
       {type = "item", name = "jewelry-silver-necklace", amount = 1},
-      {type = "item", name = "diamond-5", amount = 1},
+      {type = "item", name = "bob-diamond-5", amount = 1},
     },
     energy_required = 10, -- crafting time
     results = 

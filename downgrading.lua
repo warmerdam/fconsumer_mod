@@ -1,6 +1,3 @@
-bobmods.lib.tech.add_recipe_unlock("tungsten-alloy-processing", "downgrade-tungsten-carbide-to-steel")
-bobmods.lib.tech.add_recipe_unlock("angels-titanium-smelting-1", "downgrade-titanium-to-steel")
-
 data:extend(
 {
   {
@@ -21,7 +18,7 @@ data:extend(
   },
   {
     type = "recipe",
-    name = "downgrade-titantium-to-steel",
+    name = "downgrade-titanium-to-steel",
     subgroup = "angels-titanium-casting",
     order = "j[angels-plate-titanium]-y",
     enabled = true,

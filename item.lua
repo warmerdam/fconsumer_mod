@@ -47,7 +47,7 @@ data:extend(
     enabled = true,
     ingredients =
     {
-      {type = "item", name = "bio-puffer-1", amount = 1},
+      {type = "item", name = "angels-bio-puffer-1", amount = 1},
     },
     energy_required = 1, -- crafting time
     results = {
@@ -73,8 +73,8 @@ data:extend(
     energy_required = 30, -- crafting time
     results = {
       {type = "item", name = "human-consumer", amount = 1},
-      {type = "item", name = "human-consumer", amount = 1, probability = 0.0025},
-      {type = "item", name = "human-happiness", amount = 1, probability = 0.01},
+      {type = "item", name = "human-consumer", amount = 1, independent_probability = 0.0025},
+      {type = "item", name = "human-happiness", amount = 1, independent_probability = 0.01},
     },
   },
   {
@@ -96,8 +96,8 @@ data:extend(
     energy_required = 30, -- crafting time
     results = {
       {type = "item", name = "human-consumer", amount = 1},
-      {type = "item", name = "human-consumer", amount = 1, probability = 0.0025},
-      {type = "item", name = "human-happiness", amount = 1, probability = 0.1},
+      {type = "item", name = "human-consumer", amount = 1, independent_probability = 0.0025},
+      {type = "item", name = "human-happiness", amount = 1, independent_probability = 0.1},
     },
   },
   {
@@ -115,12 +115,12 @@ data:extend(
       {type = "item", name = "human-consumer", amount = 10},
       {type = "item", name = "food", amount = 10},
       {type = "item", name = "consumer-product", amount = 10},
-      {type = "fluid", name = "water-purified", amount = 50},
+      {type = "fluid", name = "angels-water-purified", amount = 50},
     },
     energy_required = 30, -- crafting time
     results = {
       {type = "item", name = "human-consumer", amount = 10},
-      {type = "item", name = "human-consumer", amount = 1, probability = 0.025},
+      {type = "item", name = "human-consumer", amount = 1, independent_probability = 0.025},
       {type = "item", name = "consumer-garbage", amount = 1},
       {type = "fluid", name = "sewage", amount = 50},
       {type = "item", name = "human-happiness", amount = 1},
@@ -145,8 +145,8 @@ data:extend(
     energy_required = 30, -- crafting time
     results = {
       {type = "item", name = "human-consumer", amount = 1},
-      {type = "item", name = "human-consumer", amount = 1, probability = 0.0025},
-      {type = "item", name = "human-happiness", amount = 1, probability = 0.2},
+      {type = "item", name = "human-consumer", amount = 1, independent_probability = 0.0025},
+      {type = "item", name = "human-happiness", amount = 1, independent_probability = 0.2},
     },
   },
   {
@@ -164,12 +164,12 @@ data:extend(
       {type = "item", name = "human-consumer", amount = 10},
       {type = "item", name = "food-all", amount = 10},
       {type = "item", name = "consumer-product", amount = 20},
-      {type = "fluid", name = "water-purified", amount = 50},
+      {type = "fluid", name = "angels-water-purified", amount = 50},
     },
     energy_required = 30, -- crafting time
     results = {
       {type = "item", name = "human-consumer", amount = 10},
-      {type = "item", name = "human-consumer", amount = 1, probability = 0.025},
+      {type = "item", name = "human-consumer", amount = 1, independent_probability = 0.025},
       {type = "item", name = "consumer-garbage", amount = 2},
       {type = "fluid", name = "sewage", amount = 50},
       {type = "item", name = "human-happiness", amount = 2},

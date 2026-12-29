@@ -61,7 +61,7 @@ data:extend(
     enabled = true,
     ingredients =
     {
-      {type = "item", name = "solid-paper", amount = 1},
+      {type = "item", name = "angels-solid-paper", amount = 1},
     },
     energy_required = 3, -- crafting time
     results = 
@@ -90,12 +90,15 @@ data:extend(
     enabled = true,
     ingredients =
     {
-      {type = "item", name = "concrete-brick", amount = 250},
+      {type = "item", name = "angels-concrete-brick", amount = 250},
       {type = "item", name = "angels-plate-aluminium", amount = 300},
-      {type = "item", name = "copper-tungsten-alloy", amount = 300},
+      {type = "item", name = "bob-copper-tungsten-alloy", amount = 300},
     },
     energy_required = 900,
-    result = "stadium"
+    results =
+    {
+      {type = "item", name = "stadium", amount = 1},
+    },
   },
   {
     type = "assembling-machine",
@@ -109,10 +112,7 @@ data:extend(
     dying_explosion = "medium-explosion",
     collision_box = {{-14.7, -14.7}, {14.7, 14.7}},
     selection_box = {{-15, -15}, {15, 15}},
-    module_specification =
-    {
-      module_slots = 2
-    },
+    module_slots = 2,
     allowed_effects = {"consumption", "pollution"},
     crafting_categories = {"stadium-show"},
     crafting_speed = 1,
@@ -120,18 +120,20 @@ data:extend(
     {
       type = "electric",
       usage_priority = "secondary-input",
-      emissions_per_minute = 15
+      emissions_per_minute = { pollution = 15 }
     },
     energy_usage = "500kW",
-    ingredient_count = 4,
-    animation =
+    graphics_set =
     {
+      animation =
+      {
         filename = "__fconsumer__/graphics/stadium.png",
         width = 1000,
         height = 1000,
         frame_count = 1,
         line_length = 1,
         shift = {0, 0},
+      },
     },
   },
   -- Entertainment - Shows (in Stadium)
@@ -154,12 +156,12 @@ data:extend(
     enabled = true,
     ingredients =
     {
-      {type = "item", name = "biter-small", amount = 2},
+      {type = "item", name = "angels-biter-small", amount = 2},
     },
     energy_required = 8, -- crafting time
     results = 
     {
-      {type = "item", name = "biter-small", amount = 1},
+      {type = "item", name = "angels-biter-small", amount = 1},
       {type = "item", name = "ent-show", amount = 10},
     },
   },
@@ -173,12 +175,12 @@ data:extend(
     enabled = true,
     ingredients =
     {
-      {type = "item", name = "biter-medium", amount = 2},
+      {type = "item", name = "angels-biter-medium", amount = 2},
     },
     energy_required = 8, -- crafting time
     results = 
     {
-      {type = "item", name = "biter-medium", amount = 1},
+      {type = "item", name = "angels-biter-medium", amount = 1},
       {type = "item", name = "ent-show", amount = 20},
     },
   },
@@ -192,12 +194,12 @@ data:extend(
     enabled = true,
     ingredients =
     {
-      {type = "item", name = "biter-big", amount = 2},
+      {type = "item", name = "angels-biter-big", amount = 2},
     },
     energy_required = 8, -- crafting time
     results = 
     {
-      {type = "item", name = "biter-big", amount = 1},
+      {type = "item", name = "angels-biter-big", amount = 1},
       {type = "item", name = "ent-show", amount = 30},
     },
   },

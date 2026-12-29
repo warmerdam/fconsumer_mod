@@ -38,7 +38,10 @@ data:extend(
       {type = "item", name = "wood", amount = 5},
     },
     energy_required = 15, -- crafting time
-    result = "home-shack"
+    results =
+    {
+      {type = "item", name = "home-shack", amount = 1},
+    },
   },
   {
     type = "assembling-machine",
@@ -52,10 +55,7 @@ data:extend(
     dying_explosion = "medium-explosion",
     collision_box = {{-0.7, -0.7}, {0.7, 0.7}},
     selection_box = {{-1, -1}, {1, 1}},
-    module_specification =
-    {
-      module_slots = 0
-    },
+    module_slots = 0,
     allowed_effects = {"consumption", "pollution"},
     crafting_categories = {"home-living-shack"},
     crafting_speed = 1,
@@ -63,18 +63,20 @@ data:extend(
     {
       type = "electric",
       usage_priority = "secondary-input",
-      emissions_per_minute = 1
+      emissions_per_minute = { pollution = 1 }
     },
     energy_usage = "10kW",
-    ingredient_count = 2,
-    animation =
+    graphics_set =
     {
+      animation =
+      {
         filename = "__fconsumer__/graphics/house-shack.png",
         width = 80,
         height = 80,
         frame_count = 1,
         line_length = 1,
         shift = {0, 0},
+      },
     },
   },
 -- Suburban house
@@ -99,7 +101,10 @@ data:extend(
       -- Add furniture?
     },
     energy_required = 30,
-    result = "home-house"
+    results =
+    {
+      {type = "item", name = "home-house", amount = 1},
+    },
   },
   {
     type = "assembling-machine",
@@ -113,10 +118,7 @@ data:extend(
     dying_explosion = "medium-explosion",
     collision_box = {{-0.7, -0.7}, {0.7, 0.7}},
     selection_box = {{-1, -1}, {1, 1}},
-    module_specification =
-    {
-      module_slots = 1
-    },
+    module_slots = 1,
     allowed_effects = {"consumption", "pollution"},
     crafting_categories = {"home-living-middle-class", "home-living-shack"},
     crafting_speed = 1,
@@ -124,18 +126,20 @@ data:extend(
     {
       type = "electric",
       usage_priority = "secondary-input",
-      emissions_per_minute = 2
+      emissions_per_minute = { pollution = 2 }
     },
     energy_usage = "25kW",
-    ingredient_count = 4,
-    animation =
+    graphics_set =
     {
+      animation =
+      {
         filename = "__fconsumer__/graphics/house.png",
         width = 80,
         height = 80,
         frame_count = 1,
         line_length = 1,
         shift = {0, 0},
+      },
     },
   },
 -- Apartment Building
@@ -161,7 +165,10 @@ data:extend(
       -- Add furniture? Cement? ...
     },
     energy_required = 30,
-    result = "home-apartment-building"
+    results =
+    {
+      {type = "item", name = "home-apartment-building", amount = 1},
+    },
   },
   {
     type = "assembling-machine",
@@ -175,10 +182,7 @@ data:extend(
     dying_explosion = "medium-explosion",
     collision_box = {{-1.7, -1.7}, {1.7, 1.7}},
     selection_box = {{-2, -2}, {2, 2}},
-    module_specification =
-    {
-      module_slots = 2
-    },
+    module_slots = 2,
     allowed_effects = {"consumption", "pollution"},
     crafting_categories = {"home-living-middle-class-apartment"},
     crafting_speed = 1,
@@ -186,32 +190,33 @@ data:extend(
     {
       type = "electric",
       usage_priority = "secondary-input",
-      emissions_per_minute = 15
+      emissions_per_minute = { pollution = 15 }
     },
     energy_usage = "200kW",
-    ingredient_count = 4,
-    animation =
+    graphics_set =
     {
+      animation =
+      {
         filename = "__fconsumer__/graphics/apartment-building.png",
         width = 160,
         height = 160,
         frame_count = 1,
         line_length = 1,
         shift = {0, 0},
+      },
     },
     fluid_boxes = {
       {
         production_type = "input",
         pipe_covers = pipecoverspictures(),
-        base_area = 10,
-        base_level = -1,
-        pipe_connections = {{type = "input", position = {0.5, -2.5}}}
+        volume = 1000,
+        pipe_connections = {{flow_direction = "input", direction = defines.direction.north, position = {0.5, -1.5}}}
       },
       {
         production_type = "output",
         pipe_covers = pipecoverspictures(),
-        base_level = 1,
-        pipe_connections = {{ position = {-0.5, 2.5} }}
+        volume = 1000,
+        pipe_connections = {{flow_direction = "output", direction = defines.direction.south, position = {-0.5, 1.5}}}
       },
     }
   },

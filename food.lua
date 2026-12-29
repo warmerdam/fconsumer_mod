@@ -28,10 +28,13 @@ data:extend(
     enabled = true,
     ingredients =
     {
-      {type = "item", name = "algae-green", amount = 5},
+      {type = "item", name = "angels-algae-green", amount = 5},
     },
     energy_required = 2, -- crafting time
-    result = "food-algae-patty"
+    results =
+    {
+      {type = "item", name = "food-algae-patty", amount = 1},
+    },
   },
 -- Food
   {
@@ -61,10 +64,13 @@ data:extend(
     subgroup = "fconsumer-specific-food",
     ingredients =
     {
-      {type = "fluid", name = "liquid-nutrient-pulp", amount = 50}
+      {type = "fluid", name = "angels-liquid-nutrient-pulp", amount = 50}
     },
     energy_required = 3, -- crafting time
-    result = "food-soylent-green"
+    results =
+    {
+      {type = "item", name = "food-soylent-green", amount = 1},
+    },
   },
   {
     type = "recipe",
@@ -74,7 +80,7 @@ data:extend(
     subgroup = "fconsumer-food",
     ingredients =
     {
-      {type = "fluid", name = "liquid-nutrient-pulp", amount = 50}
+      {type = "fluid", name = "angels-liquid-nutrient-pulp", amount = 50}
     },
     energy_required = 3, -- crafting time
     results = {
@@ -98,9 +104,9 @@ data:extend(
     enabled = true,
     ingredients =
     {
-      {type = "item", name = "solid-corn", amount = 1},
-      {type = "item", name = "solid-beans", amount = 1},
-      {type = "item", name = "solid-nuts", amount = 1},
+      {type = "item", name = "angels-solid-corn", amount = 1},
+      {type = "item", name = "angels-solid-beans", amount = 1},
+      {type = "item", name = "angels-solid-nuts", amount = 1},
     },
     energy_required = 3, -- crafting time
     results = {
@@ -117,9 +123,9 @@ data:extend(
     main_product = "", -- force use of recipe name.
     ingredients =
     {
-      {type = "item", name = "solid-corn", amount = 1},
-      {type = "item", name = "solid-beans", amount = 1},
-      {type = "item", name = "solid-nuts", amount = 1},
+      {type = "item", name = "angels-solid-corn", amount = 1},
+      {type = "item", name = "angels-solid-beans", amount = 1},
+      {type = "item", name = "angels-solid-nuts", amount = 1},
     },
     energy_required = 3, -- crafting time
     results = {
@@ -143,8 +149,8 @@ data:extend(
     enabled = true,
     ingredients =
     {
-      {type = "item", name = "solid-leafs", amount = 2},
-      {type = "item", name = "solid-pips", amount = 1},
+      {type = "item", name = "angels-solid-leafs", amount = 2},
+      {type = "item", name = "angels-solid-pips", amount = 1},
     },
     energy_required = 3, -- crafting time
     results = {
@@ -161,8 +167,8 @@ data:extend(
     main_product = "", -- force use of recipe name.
     ingredients =
     {
-      {type = "item", name = "solid-leafs", amount = 2},
-      {type = "item", name = "solid-pips", amount = 1},
+      {type = "item", name = "angels-solid-leafs", amount = 2},
+      {type = "item", name = "angels-solid-pips", amount = 1},
     },
     energy_required = 3, -- crafting time
     results = {
@@ -186,8 +192,8 @@ data:extend(
     enabled = true,
     ingredients =
     {
-      {type = "item", name = "solid-corn", amount = 2},
-      {type = "item", name = "solid-nuts", amount = 1},
+      {type = "item", name = "angels-solid-corn", amount = 2},
+      {type = "item", name = "angels-solid-nuts", amount = 1},
     },
     energy_required = 3, -- crafting time
     results = {
@@ -204,8 +210,8 @@ data:extend(
     main_product = "", -- force use of recipe name.
     ingredients =
     {
-      {type = "item", name = "solid-corn", amount = 2},
-      {type = "item", name = "solid-nuts", amount = 1},
+      {type = "item", name = "angels-solid-corn", amount = 2},
+      {type = "item", name = "angels-solid-nuts", amount = 1},
     },
     energy_required = 3, -- crafting time
     results = {
@@ -230,10 +236,10 @@ data:extend(
     enabled = true,
     ingredients =
     {
-      {type = "item", name = "solid-leafs", amount = 2},
-      {type = "item", name = "solid-beans", amount = 1},
-      {type = "item", name = "bio-raw-meat", amount = 1},
-      {type = "fluid", name = "liquid-vegetable-oil", amount = 3},
+      {type = "item", name = "angels-solid-leafs", amount = 2},
+      {type = "item", name = "angels-solid-beans", amount = 1},
+      {type = "item", name = "angels-bio-raw-meat", amount = 1},
+      {type = "fluid", name = "angels-liquid-vegetable-oil", amount = 3},
     },
     energy_required = 3, -- crafting time
     results = {
@@ -251,10 +257,10 @@ data:extend(
     main_product = "", -- force use of recipe name.
     ingredients =
     {
-      {type = "item", name = "solid-leafs", amount = 2},
-      {type = "item", name = "solid-beans", amount = 1},
-      {type = "item", name = "bio-raw-meat", amount = 1},
-      {type = "fluid", name = "liquid-vegetable-oil", amount = 3},
+      {type = "item", name = "angels-solid-leafs", amount = 2},
+      {type = "item", name = "angels-solid-beans", amount = 1},
+      {type = "item", name = "angels-bio-raw-meat", amount = 1},
+      {type = "fluid", name = "angels-liquid-vegetable-oil", amount = 3},
     },
     energy_required = 3, -- crafting time
     results = {
@@ -283,7 +289,7 @@ data:extend(
     ingredients =
     {
       {type = "item", name = "raw-fish", amount = 1},
-      {type = "fluid", name = "liquid-vegetable-oil", amount = 2},
+      {type = "fluid", name = "angels-liquid-vegetable-oil", amount = 2},
     },
     energy_required = 3, -- crafting time
     results = {
@@ -301,8 +307,8 @@ data:extend(
     main_product = "", -- force use of recipe name.
     ingredients =
     {
-      {type = "item", name = "alien-fish-1-raw", amount = 1},
-      {type = "fluid", name = "liquid-vegetable-oil", amount = 2},
+      {type = "item", name = "angels-alien-fish-1-raw", amount = 1},
+      {type = "fluid", name = "angels-liquid-vegetable-oil", amount = 2},
     },
     energy_required = 3, -- crafting time
     results = {
@@ -321,7 +327,7 @@ data:extend(
     ingredients =
     {
       {type = "item", name = "raw-fish", amount = 1},
-      {type = "fluid", name = "liquid-vegetable-oil", amount = 2},
+      {type = "fluid", name = "angels-liquid-vegetable-oil", amount = 2},
     },
     energy_required = 3, -- crafting time
     results = {
@@ -339,8 +345,8 @@ data:extend(
     main_product = "", -- force use of recipe name.
     ingredients =
     {
-      {type = "item", name = "alien-fish-1-raw", amount = 1},
-      {type = "fluid", name = "liquid-vegetable-oil", amount = 2},
+      {type = "item", name = "angels-alien-fish-1-raw", amount = 1},
+      {type = "fluid", name = "angels-liquid-vegetable-oil", amount = 2},
     },
     energy_required = 3, -- crafting time
     results = {

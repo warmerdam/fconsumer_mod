@@ -97,6 +97,10 @@ data:extend(
   {
     type = "recipe",
     name = "consumer-product-furniture",
+    icons = {
+      { icon = "__fconsumer__/icons/cp-furniture.png", icon_size = 32 },
+      { icon = "__fconsumer__/icons/cp-badge.png", icon_size = 32 },
+    },
     enabled = true,
     ingredients =
     {
@@ -149,6 +153,10 @@ data:extend(
   {
     type = "recipe",
     name = "consumer-product-toy",
+    icons = {
+      { icon = "__fconsumer__/icons/cp-toy.png", icon_size = 32 },
+      { icon = "__fconsumer__/icons/cp-badge.png", icon_size = 32 },
+    },
     enabled = true,
     ingredients =
     {
@@ -189,6 +197,10 @@ data:extend(
   {
     type = "recipe",
     name = "consumer-product-coins",
+    icons = {
+      { icon = "__fconsumer__/icons/cp-coins.png", icon_size = 32 },
+      { icon = "__fconsumer__/icons/cp-badge.png", icon_size = 32 },
+    },
     enabled = true,
     ingredients =
     {
@@ -230,6 +242,10 @@ data:extend(
   {
     type = "recipe",
     name = "consumer-product-smart-phone",
+    icons = {
+      { icon = "__fconsumer__/icons/cp-smart-phone.png", icon_size = 32 },
+      { icon = "__fconsumer__/icons/cp-badge.png", icon_size = 32 },
+    },
     enabled = true,
     ingredients =
     {
@@ -268,6 +284,10 @@ data:extend(
   {
     type = "recipe",
     name = "consumer-product-cookware",
+    icons = {
+      { icon = "__fconsumer__/icons/cp-cookware.png", icon_size = 32 },
+      { icon = "__fconsumer__/icons/cp-badge.png", icon_size = 32 },
+    },
     enabled = true,
     ingredients =
     {
@@ -309,6 +329,10 @@ data:extend(
   {
     type = "recipe",
     name = "consumer-product-car",
+    icons = {
+      { icon = "__fconsumer__/icons/cp-car.png", icon_size = 32 },
+      { icon = "__fconsumer__/icons/cp-badge.png", icon_size = 32 },
+    },
     enabled = true,
     ingredients =
     {
@@ -349,6 +373,10 @@ data:extend(
   {
     type = "recipe",
     name = "consumer-product-appliance",
+    icons = {
+      { icon = "__fconsumer__/icons/cp-appliance.png", icon_size = 32 },
+      { icon = "__fconsumer__/icons/cp-badge.png", icon_size = 32 },
+    },
     enabled = true,
     ingredients =
     {

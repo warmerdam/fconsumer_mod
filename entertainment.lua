@@ -34,6 +34,10 @@ data:extend(
   {
     type = "recipe",
     name = "cp-from-entertainment",
+    icons = {
+      { icon = "__fconsumer__/icons/cp-entertainment.png", icon_size = 32 },
+      { icon = "__fconsumer__/icons/cp-badge.png", icon_size = 32 },
+    },
     enabled = true,
     ingredients =
     {

@@ -19,6 +19,10 @@ data:extend(
   {
     type = "recipe",
     name = "consumer-product-from-jewelry",
+    icons = {
+      { icon = "__fconsumer__/icons/jewelry.png", icon_size = 32 },
+      { icon = "__fconsumer__/icons/cp-badge.png", icon_size = 32 },
+    },
     enabled = true,
     ingredients =
     {

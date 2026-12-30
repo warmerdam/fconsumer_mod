@@ -19,6 +19,11 @@ data:extend(
   {
     type = "recipe",
     name = "entertainment-mixed",
+    icons = {
+      { icon = "__fconsumer__/icons/ent-book.png", icon_size = 32, scale = 0.72, shift = {-5, -4} },
+      { icon = "__fconsumer__/icons/cp-ent-show.png", icon_size = 32, scale = 0.72, shift = {5, -1} },
+      { icon = "__fconsumer__/icons/ent-badge.png", icon_size = 32 },
+    },
     enabled = true,
     ingredients =
     {
@@ -267,6 +272,10 @@ data:extend(
   {
     type = "recipe",
     name = "entertainment-show",
+    icons = {
+      { icon = "__fconsumer__/icons/cp-ent-show.png", icon_size = 32 },
+      { icon = "__fconsumer__/icons/ent-badge.png", icon_size = 32 },
+    },
     enabled = true,
     ingredients =
     {
